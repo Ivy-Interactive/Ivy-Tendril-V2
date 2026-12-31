@@ -13,5 +13,5 @@
 # Bumping this is a deliberate act: raise the version here and in the workflows (the test names them
 # all), run the gates, and land it on its own.
 [toolchain]
-channel = "1.98.1"
+channel = "1.101.0"
 components = ["clippy", "rustfmt"]
